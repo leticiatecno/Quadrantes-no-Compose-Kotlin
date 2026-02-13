@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Quadrantes no Compose</string>
+    <string name="quadrante1_text1">Text composable</string>
+    <string name="quadrante1_text2" >Displays text and follows the recommended Material Design guidelines.</string>
+    <string name="quadrante2_titulo2">Image composable</string>
+    <string name="quadrante2_descricao2">Creates a composable that lays out and draws a given Painter class object.</string>
+    <string name="quadrante3_titulo1">Row composable</string>
+    <string name="quadrante3_descricao">A layout composable that places its children in a horizontal sequence.</string>
+    <string name="quadrante4_titulo">Column composable</string>
+    <string name="quadrante4_descricao">A layout composable that places its children in a vertical sequence.</string>
+</resources>
